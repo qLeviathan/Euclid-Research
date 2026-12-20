@@ -1,0 +1,13 @@
+board,operation,cases,distinct_inputs,matched,mismatches
+A,canonicalization,120,117,120,0
+A,ordered_append,60,60,60,0
+A,candidate_selection,80,80,80,0
+B,canonicalization,120,117,120,0
+B,ordered_append,60,60,60,0
+B,candidate_selection,80,80,80,0
+C,canonicalization,120,117,120,0
+C,ordered_append,60,60,60,0
+C,candidate_selection,80,80,80,0
+D,canonicalization,120,117,120,0
+D,ordered_append,60,60,60,0
+D,candidate_selection,80,80,80,0
